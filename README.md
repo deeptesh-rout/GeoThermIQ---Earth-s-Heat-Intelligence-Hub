@@ -1,4 +1,3 @@
-Great—this is a **serious, multi-layered project**, so I’ll walk through it **end-to-end**, explaining **what each part means, why it exists, and how all pieces connect**. Think of this as a **guided deep dive**, not just a code walkthrough.
 
 ---
 
